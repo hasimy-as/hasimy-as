@@ -63,10 +63,10 @@ GovTech Procurement's service for procurement of goods digital transformation wi
 
 ### 🌤️ Jakarta Weather & Time
 
-> Currently, the weather in Jakarta is **33°C** with **scattered clouds**.
-> The sun rises at **05:39** and sets at **18:08** (WIB).
+> Currently, the weather in Jakarta is **34°C** with **overcast clouds**.
+> The sun rises at **05:40** and sets at **18:09** (WIB).
 
 <div align="center">
   <br/>
-  <p><small><i>This README is dynamically updated. Last refresh: Tuesday 29 December at 12:32 GMT+7</i></small></p>
+  <p><small><i>This README is dynamically updated. Last refresh: Wednesday 30 December at 11:32 GMT+7</i></small></p>
 </div>
